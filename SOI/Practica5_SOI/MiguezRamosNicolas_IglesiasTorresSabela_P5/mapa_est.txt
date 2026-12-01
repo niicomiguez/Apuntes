@@ -1,0 +1,12 @@
+00400000-00401000 r--p 00000000 103:03 1583326                           /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/ej7_est
+00401000-0048d000 r-xp 00001000 103:03 1583326                           /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/ej7_est
+0048d000-004b5000 r--p 0008d000 103:03 1583326                           /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/ej7_est
+004b5000-004ba000 r--p 000b4000 103:03 1583326                           /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/ej7_est
+004ba000-004bc000 rw-p 000b9000 103:03 1583326                           /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/ej7_est
+004bc000-004c2000 rw-p 00000000 00:00 0 
+36595000-365b7000 rw-p 00000000 00:00 0                                  [heap]
+7335b7680000-7335b7684000 r--p 00000000 00:00 0                          [vvar]
+7335b7684000-7335b7686000 r--p 00000000 00:00 0                          [vvar_vclock]
+7335b7686000-7335b7688000 r-xp 00000000 00:00 0                          [vdso]
+7fff20c6c000-7fff20c8e000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

@@ -1,0 +1,31 @@
+gcc apartado1.c -o apartado1
+./apartado1
+
+gcc apartado2.c -o apartado2
+./apartado2 
+
+gcc apartado3.c -o apartado3
+./apartado3
+
+gcc -Wall -O0 ej4.c -o apartado4
+./apartado4 100 -p
+
+gcc -Wall -O0 -pthread ej5.c -o apartado5
+./apartado5
+sudo sysctl -w kernel.randomize_va_space=2
+
+gcc -Wall -O0 pej6.c -o pej6 && gcc -Wall -O0 hej6.c -o hej6
+./pej6
+
+##### Compilar versión DINÁMICA (por defecto)
+gcc ej7.c -o ej7_din -lm
+##### Compilar versión ESTÁTICA (-static)
+gcc ej7.c -static -o ej7_est -lm
+##### Comprobar diferencia de tamaño en disco
+ls -lh ej7_din ej7_est
+##### Ejecutar ambos (pasando un número como argumento, ej. 1.  5, -para que gcc no precalcule sin)
+./ej7_din 1.5 mapa_din.txt
+./ej7_est 1.5 mapa_est.txt
+
+gcc -Wall -O0 -pthread apartado8.c -o apartado8
+./apartado8 &

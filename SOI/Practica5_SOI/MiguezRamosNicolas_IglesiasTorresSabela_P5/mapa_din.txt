@@ -1,0 +1,29 @@
+596b03870000-596b03871000 r--p 00000000 103:03 1583325                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/ej7_din
+596b03871000-596b03872000 r-xp 00001000 103:03 1583325                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/ej7_din
+596b03872000-596b03873000 r--p 00002000 103:03 1583325                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/ej7_din
+596b03873000-596b03874000 r--p 00002000 103:03 1583325                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/ej7_din
+596b03874000-596b03875000 rw-p 00003000 103:03 1583325                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/ej7_din
+596b3be59000-596b3be7a000 rw-p 00000000 00:00 0                          [heap]
+7bfbdfa00000-7bfbdfa28000 r--p 00000000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7bfbdfa28000-7bfbdfbb1000 r-xp 00028000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7bfbdfbb1000-7bfbdfc00000 r--p 001b1000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7bfbdfc00000-7bfbdfc04000 r--p 001ff000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7bfbdfc04000-7bfbdfc06000 rw-p 00203000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7bfbdfc06000-7bfbdfc13000 rw-p 00000000 00:00 0 
+7bfbdfcfb000-7bfbdfcfe000 rw-p 00000000 00:00 0 
+7bfbdfcfe000-7bfbdfd0e000 r--p 00000000 103:05 1475262                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7bfbdfd0e000-7bfbdfd8d000 r-xp 00010000 103:05 1475262                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7bfbdfd8d000-7bfbdfde5000 r--p 0008f000 103:05 1475262                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7bfbdfde5000-7bfbdfde6000 r--p 000e7000 103:05 1475262                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7bfbdfde6000-7bfbdfde7000 rw-p 000e8000 103:05 1475262                   /usr/lib/x86_64-linux-gnu/libm.so.6
+7bfbdfdf8000-7bfbdfdfa000 rw-p 00000000 00:00 0 
+7bfbdfdfa000-7bfbdfdfe000 r--p 00000000 00:00 0                          [vvar]
+7bfbdfdfe000-7bfbdfe00000 r--p 00000000 00:00 0                          [vvar_vclock]
+7bfbdfe00000-7bfbdfe02000 r-xp 00000000 00:00 0                          [vdso]
+7bfbdfe02000-7bfbdfe03000 r--p 00000000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7bfbdfe03000-7bfbdfe2e000 r-xp 00001000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7bfbdfe2e000-7bfbdfe38000 r--p 0002c000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7bfbdfe38000-7bfbdfe3a000 r--p 00036000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7bfbdfe3a000-7bfbdfe3c000 rw-p 00038000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffd269b3000-7ffd269d5000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

@@ -1,0 +1,25 @@
+5f44d5079000-5f44d507a000 r--p 00000000 103:03 1583305                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/pej6
+5f44d507a000-5f44d507b000 r-xp 00001000 103:03 1583305                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/pej6
+5f44d507b000-5f44d507c000 r--p 00002000 103:03 1583305                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/pej6
+5f44d507c000-5f44d507d000 r--p 00002000 103:03 1583305                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/pej6
+5f44d507d000-5f44d507e000 rw-p 00003000 103:03 1583305                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/pej6
+5f44d7da7000-5f44d7dc8000 rw-p 00000000 00:00 0                          [heap]
+7e92f27ff000-7e92f2c00000 rw-p 00000000 00:00 0 
+7e92f2c00000-7e92f2c28000 r--p 00000000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7e92f2c28000-7e92f2db1000 r-xp 00028000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7e92f2db1000-7e92f2e00000 r--p 001b1000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7e92f2e00000-7e92f2e04000 r--p 001ff000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7e92f2e04000-7e92f2e06000 rw-p 00203000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+7e92f2e06000-7e92f2e13000 rw-p 00000000 00:00 0 
+7e92f2f2d000-7e92f2f30000 rw-p 00000000 00:00 0 
+7e92f2f41000-7e92f2f43000 rw-p 00000000 00:00 0 
+7e92f2f43000-7e92f2f47000 r--p 00000000 00:00 0                          [vvar]
+7e92f2f47000-7e92f2f49000 r--p 00000000 00:00 0                          [vvar_vclock]
+7e92f2f49000-7e92f2f4b000 r-xp 00000000 00:00 0                          [vdso]
+7e92f2f4b000-7e92f2f4c000 r--p 00000000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7e92f2f4c000-7e92f2f77000 r-xp 00001000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7e92f2f77000-7e92f2f81000 r--p 0002c000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7e92f2f81000-7e92f2f83000 r--p 00036000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7e92f2f83000-7e92f2f85000 rw-p 00038000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffe939ed000-7ffe93a0f000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

@@ -1,0 +1,23 @@
+61b6db25f000-61b6db260000 r--p 00000000 103:03 1583306                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/hej6
+61b6db260000-61b6db261000 r-xp 00001000 103:03 1583306                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/hej6
+61b6db261000-61b6db262000 r--p 00002000 103:03 1583306                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/hej6
+61b6db262000-61b6db263000 r--p 00002000 103:03 1583306                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/hej6
+61b6db263000-61b6db264000 rw-p 00003000 103:03 1583306                   /media/nico/6AB6F5A4B6F570C5/Users/User/Desktop/Apuntes/SOI/Practica5_SOI/MiguezRamosNicolas_IglesiasTorresSabela_P5/hej6
+776a4b000000-776a4b028000 r--p 00000000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+776a4b028000-776a4b1b1000 r-xp 00028000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+776a4b1b1000-776a4b200000 r--p 001b1000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+776a4b200000-776a4b204000 r--p 001ff000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+776a4b204000-776a4b206000 rw-p 00203000 103:05 1475259                   /usr/lib/x86_64-linux-gnu/libc.so.6
+776a4b206000-776a4b213000 rw-p 00000000 00:00 0 
+776a4b28a000-776a4b28d000 rw-p 00000000 00:00 0 
+776a4b29e000-776a4b2a0000 rw-p 00000000 00:00 0 
+776a4b2a0000-776a4b2a4000 r--p 00000000 00:00 0                          [vvar]
+776a4b2a4000-776a4b2a6000 r--p 00000000 00:00 0                          [vvar_vclock]
+776a4b2a6000-776a4b2a8000 r-xp 00000000 00:00 0                          [vdso]
+776a4b2a8000-776a4b2a9000 r--p 00000000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+776a4b2a9000-776a4b2d4000 r-xp 00001000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+776a4b2d4000-776a4b2de000 r--p 0002c000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+776a4b2de000-776a4b2e0000 r--p 00036000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+776a4b2e0000-776a4b2e2000 rw-p 00038000 103:05 1475256                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffc15e2c000-7ffc15e4e000 rw-p 00000000 00:00 0                          [stack]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

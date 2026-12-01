@@ -130,6 +130,7 @@ int main(int argc, char *argv[]){
         else
             mib = (size_t)atol(argv[i]);
     }
+    // es lo mismo que size_t n = mib * 1024 * 1024;
     size_t n = mib << 20; //multiplica por 2^20 para desplazar 20 bits a la izda 
 
     // Lo mismo que muestra la orden "getconf PAGESIZE"
