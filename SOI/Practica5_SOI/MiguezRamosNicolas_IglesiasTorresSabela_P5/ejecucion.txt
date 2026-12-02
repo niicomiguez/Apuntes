@@ -29,3 +29,7 @@ ls -lh ej7_din ej7_est
 
 gcc -Wall -O0 -pthread apartado8.c -o apartado8
 ./apartado8 &
+
+gcc -Wall -O0 ej9.c -o ej9
+./ej9
+sudo python3 LeerPagemap.py PID direccion

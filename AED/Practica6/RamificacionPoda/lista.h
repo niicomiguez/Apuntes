@@ -2,7 +2,7 @@
 #define LISTA_H
 #define MAX_N 10
 
-#define N 7
+#define N 3
 
 /* Definición del nodo del árbol de Ramificación y Poda */
 typedef struct
