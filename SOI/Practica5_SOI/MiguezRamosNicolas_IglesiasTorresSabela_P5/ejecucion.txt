@@ -28,7 +28,7 @@ ls -lh ej7_din ej7_est
 ./ej7_est 1.5 mapa_est.txt
 
 gcc -Wall -O0 -pthread apartado8.c -o apartado8
-./apartado8 &
+./apartado8
 
 gcc -Wall -O0 ej9.c -o ej9
 ./ej9
